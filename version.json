@@ -1,9 +1,9 @@
 {
-  "versao": "1.0.2",
+  "versao": "1.0.3",
   "data": "2026-12-18",
-  "novidades": "- correção de mensagem de log",
+  "novidades": "- Correção de forma de login",
   "obrigatoria": true,
-  "setup_url": "https://github.com/tomas145724/ConsultaCNPJ-releases/releases/download/v1.0.2/ConsultaCNPJ_Setup_latest.exe",
-  "sha256": "c65b5c6fa501cee80eeba50d29e067df05d66bbd0ba9839a6f888675cd356814",
-  "assinatura": "BhJzKujC7F9ib2/cYAScdt4vzkiWfUD17HKm94yalbOU/2Mw7E7gNWUIfpmxBhzdf4VIwRTr9dd72YGN7AmGBA=="
+  "setup_url": "https://github.com/tomas145724/ConsultaCNPJ-releases/releases/download/v1.0.3/ConsultaCNPJ_Setup_latest.exe",
+  "sha256": "1636cfebfd654535e80a7b2fdd2e2d9e900aee0b633dd18a3955e919972bc998",
+  "assinatura": "JdhQ6xJrkDAYYoPTexCjIeijsGp/rrfCuMbFe6GXnitoktUA5mkFAUSF61Hw1BelLWlfSJpIQj8pie03csxxAw=="
 }
